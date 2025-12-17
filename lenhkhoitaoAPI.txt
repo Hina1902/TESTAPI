@@ -1,0 +1,5 @@
+express --view=hbs
+npm i
+npm run start
+npm i nodemon
+npm i mongoose
